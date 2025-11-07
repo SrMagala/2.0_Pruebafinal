@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+
+</head>
+<body>
+    <div class="grid-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img src="assets/img/Icons/Logo.jpg" alt="Logotipo prototipo 1">
+                    <span>Diego Navarro</span>
+                </div>
+                <p class="tagline">Concept artist/ Illustrator</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-links">
+                    <a href="#" class="active"><i class="fas fa-home"></i>Buscar</a>
+                    <a href="#gallery"><i class="fas fa-images"></i>Galeria</a>
+                    <a href="#projects"><i class="fas fa-project-diagram"></i> Proyectos</a>
+                    <a href="#about"><i class="fas fa-user"></i>Sobre Mi</a>
+                </div>
+            </nav>
+
+            <div class="contact-info">
+                <h4>Contacto</h4>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>diegonavarro.concept@gmail.com</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+57 320 456 7890</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Santiago, Chile</span>
+                </div>
+            </div>
+        </aside>
+        
+
+         <!-- Filtros de Busqueda -->
+        <section class="filters">
+            <button class="menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+
+            <h3 class="search-tittle">Explora mi trabajo</h3>
+            <div class="filter-section">
+
+                <!-- btn buscar y proyectos -->
+                <div class="filter-row">
+                    <input type="text" class="form-control custom-input" placeholder="Buscar proyectos...">
+                    <button class="btn btn-primary" type="button">
+                        <i class="fas fa-search"></i> Buscar
+                    </button>
+                </div>
+
+                <div class="filter-row">
+                    <select class="form-select custom-select">
+                        <option selected> Categoria</option>
+                        <option value="1"> Concept Character</option>
+                        <option value="2"> Enviroment Desing</option>
+                        <option value="3"> Props / Vehicles </option>
+                        <option value="4"> Illustrations </option>
+                    </select>
+                </div>
+
+                <!--Filtro por tiempo-->
+                <div class="filter-row">
+                    <select class="form-select custom-select">
+                        <option selected> Ordenar por</option>
+                        <option value="1"> Más Reciente</option>
+                        <option value="2"> Más Antiguo</option>
+                        <option value="3"> Más Popular</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Seccion Principal -->
+        <main>
+
+            <!-- Galeria -->
+             <section id="gallery">
+                <h2 class="section-title">Mis Imagenes</h2>
+                <div class="gallery-grid">
+
+                    <!-- Imagen 1 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img1.jpg" alt="Imagen 1" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 2 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img2.jpg" alt="Imagen 2" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 3 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img3.jpg" alt="Imagen 3" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 4 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img4.jpg" alt="Imagen 4" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 5 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img5.jpg" alt="Imagen 5" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 6 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img6.jpg" alt="Imagen 6" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 7 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img7.jpg" alt="Imagen 7" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 8 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img8.jpg" alt="Imagen 8" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 9 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img9.jpg" alt="Imagen 9" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 10 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img10.jpg" alt="Imagen 10" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 11 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img11.jpg" alt="Imagen 11" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 12 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img12.jpg" alt="Imagen 12" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 13 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img13.jpg" alt="Imagen 13" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 14 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img14.jpg" alt="Imagen 14" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 15-->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img15.jpg" alt="Imagen 15" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 16 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img16.jpg" alt="Imagen 16" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 17 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img17.jpg" alt="Imagen 17" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 18 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img18.jpg" alt="Imagen 18" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 19 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img19.jpg" alt="Imagen 19" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 20 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img20.jpg" alt="Imagen 20" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+
+                    <!-- Imagen 21 -->
+                     <div class="gallery-item">
+                        <img src="assets/img/Galeria/img21.jpg" alt="Imagen 21" loading="lazy">
+                        <div class="gallery-overlay">
+                            <button class="gallery-btn">Ver</button>
+                        </div>
+                     </div>
+                </div>
+             </section>
+
+             <div class="pagination">
+                <button id="prev" class="page-btn">Anterior</button>
+                <span id="page-info">1 / 2</span>
+                <button id="next" class="page-btn">Siguiente</button>
+             </div>
+
+            <!-- Proyectos -->
+             <section id="projects">
+                <h2 class="section-title">Mis proyectos</h2>
+                <div class="projects-grid">
+
+
+                    <!-- Proyecto 1 -->
+                    <div class="card shadow-sm border-0">
+                        <img 
+                            src="assets/img/alta-res/unbound/Portada.jpg" 
+                            alt="Proyecto Unbound 2024 - Concept Characters"
+                            class="card-img-top"
+                            loading="lazy"
+                            >
+
+                        <div class="card-minimal-info">
+                            <h5 class="card-minimal-title">Unbound</h5>
+                            <p class="card-minimal-category">Character Design</p>
+                        </div>
+
+                        <div class="card-overlay">
+                            <h5 class="card-title">Proyecto Unbound</h5>
+                            <span class="card-category">Character Design</span>
+                            <p class="card-description">Diseño conceptual de personaje para un mundo de fantasia orientada en Don Quijote.</p>
+                            <a href="#" class="card-buttom btn btn-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 2 -->
+                    <div class="card shadow-sm border-0">
+                        <img 
+                            src="assets/img/alta-res/hades/Portada.jpg" 
+                            alt="Proyecto Hades 2023 - Concept Fan art"
+                            class="card-img-top"
+                            loading="lazy"
+                            >
+
+                        <div class="card-minimal-info">
+                            <h5 class="card-minimal-title">Hades Fan art</h5>
+                            <p class="card-minimal-category">Character Design, Enviroment Design</p>
+                            
+                        </div>
+
+                        <div class="card-overlay">
+                            <h5 class="card-title">Hades FanArt</h5>
+                            <span class="card-category">Character Design</span>
+                            <span class="card-category">Enviroment Design</span>
+                            <p class="card-description">Diseño conceptual de personajes y Enviroment para el juego Hades.</p>
+                            <a href="#" class="card-buttom btn btn-primary">Ver Proyecto</a>
+                        </div> 
+                     </div>
+
+                    <!-- Proyecto 3 -->
+                    <div class="card shadow-sm border-0">
+                        <img 
+                            src="assets/img/alta-res/last-breath/diego-navarro-enviorment-prop.jpg" 
+                            alt="Proyecto Unbound 2024 - Concept Characters"
+                            class="card-img-top"
+                            loading="lazy"
+                            >
+
+                        <div class="card-minimal-info">
+                            <h5 class="card-minimal-title"> Lasth Breath</h5>
+                            <p class="card-minimal-category">Generalist Design</p>
+                        </div>
+
+                        <div class="card-overlay">
+                            <h5 class="card-title">Proyecto Lasth Breath</h5>
+                            <span class="card-category">Generalist Design</span>
+                            <p class="card-description">Diseño conceptual de un mundo apocaliptico estilo mad max.</p>
+                            <a href="#" class="card-buttom btn btn-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 4 -->
+                    <div class="card shadow-sm border-0c">
+                        <img 
+                            src="assets/img/alta-res/coold-blood/06_DN_Interior-enviroment.jpg" 
+                            alt="Proyecto Unbound 2024 - Concept Characters"
+                            class="card-img-top"
+                            loading="lazy"
+                            >
+
+                        <div class="card-minimal-info">
+                            <h5 class="card-minimal-title">Cold Blood</h5>
+                            <p class="card-minimal-category">Generalist Design</p>
+                        </div>
+
+                        <div class="card-overlay">
+                            <h5 class="card-title">Proyecto Cold Blood</h5>
+                            <span class="card-category">Generalist Design</span>
+                            <p class="card-description">Diseño conceptual de videojuego de terror orientado en la Antartica.</p>
+                            <a href="#" class="card-buttom btn btn-primary">Ver Proyecto</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CV -->
+            <section class="cv-section">
+                <h1>Concept Artist / Illustrator</h1>
+                <p>Dando vida a mundos imaginarios a través del arte digital. Especializado en diseño de personajes y entornos para videojuegos y cine.</p>
+                <button class="btn btn-primary btn-lg">
+                    <i class="fas fa-download"></i> Descargar CV
+                </button>
+            </section>
+
+             <!-- Sobre Mi -->
+            <section class="about" id="about">
+                    <h2>Sobre Mi</h2>
+                    <p>Soy un artista de concept art apasionado por crear mundos imaginarios y personajes memorables. Con formación en Bellas Artes y especialización en diseño digital, busco oportunidades para contribuir a proyectos innovadores en la industria del entretenimiento.</p>
+                    <p>Mi enfoque combina técnicas tradicionales con herramientas digitales modernas para crear arte que inspire y conecte emocionalmente con la audiencia.</p>
+
+            <div class="skill-tags">
+                <span class="badge bg-primary">
+                    <img src="assets/img/Icons/ph.png" alt="Photoshop" class="skill-icon"> Photoshop
+                </span>
+                <span class="badge bg-warning text-dark">
+                    <img src="assets/img/Icons/bl.png" alt="Blender" class="skill-icon"> Blender
+                </span>
+                <span class="badge bg-secondary">
+                    <img src="assets/img/Icons/zbr.png" alt="ZBrush" class="skill-icon"> ZBrush
+                </span>
+                <span class="badge bg-success">
+                    <img src="assets/img/Icons/pt.png" alt="Substance Painter" class="skill-icon"> Substance Painter
+                </span>
+                <span class="badge bg-info text-dark">
+                    <img src="assets/img/Icons/pro.webp" alt="Procreate" class="skill-icon"> Procreate
+                </span>
+                <span class="badge bg-primary">
+                    <img src="assets/img/Icons/clp.png" alt="Clip Studio Paint" class="skill-icon"> Clip Studio Paint
+                </span>
+            </div>
+</section>
+
+
+    
+
+        </main>
+
+        <!-- Pie de Pagina -->
+         <footer id="contact">
+            <p>&copy; 2025 Diego Navarro. Todos los derechos reservados</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-artstation"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+         </footer>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="assets/js/script.js"> </script>
+    <script src="assets/js/advance-loader.js"></script>
+
+</body>
+</html>
